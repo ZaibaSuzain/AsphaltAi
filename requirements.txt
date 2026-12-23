@@ -1,7 +1,17 @@
-streamlit>=1.40
-ultralytics>=8.3
-huggingface_hub>=0.24
-folium>=0.17
-streamlit-folium>=0.22
-pandas>=2.0
-pillow>=10.0
+streamlit
+streamlit-folium
+streamlit-searchbox
+streamlit-geolocation
+streamlit-js-eval
+folium
+pandas
+sqlalchemy
+psycopg2-binary
+pillow
+huggingface_hub
+ultralytics
+
+# CPU-only PyTorch: much smaller than the default download, and the server has no GPU anyway
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
